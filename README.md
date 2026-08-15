@@ -1,3 +1,5 @@
+
+
 # Fuel Prices in the Netherlands
 
 This project is about collecting the fuel prices around the Netherlands. An way of collecting this information is using the api that some companies like 'Makro' make publicly available.
@@ -77,4 +79,4 @@ The ANWB only allows station lookups on an small targeted map 'geobox'. So for g
 
 **How to collect data?**
 
-Run this script daily :)
+Run `python main.py` daily :)
